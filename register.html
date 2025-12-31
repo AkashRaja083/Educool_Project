@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Educool</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Assets/register.css">
+</head>
+<body>
+    <div class="reg-container">
+        <div class="reg-card">
+            <a href="index.html" target="_blank" style="text-decoration: none;">
+            <div class="logo">Edu<span>cool</span></div>
+            </a>
+            <h2>Create Your Account</h2>
+            <form id="regForm">
+                <input type="text" id="fullName" placeholder="Full Name">
+                <input type="email" id="regEmail" placeholder="Email Address">
+                <input type="password" id="regPass" placeholder="Password">
+                <input type="password" id="confirmPass" placeholder="Confirm Password">
+                
+                <div class="terms">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree to the Terms & Conditions</label>
+                </div>
+                
+                <span id="regError" class="error-msg"></span>
+                <button type="submit" class="btn-reg">Sign Up</button>
+            </form>
+            <p class="footer-text">Already have an account? <a href="login.html">Login</a></p>
+        </div>
+    </div>
+    <script src="register.js"></script>
+</body>
+</html>

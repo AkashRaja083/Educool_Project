@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Educool</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">Edu<span>cool</span></span>
+                </a>
+            </div>
+            <div class="nav-auth">
+                <a href="login.html" class="login-link">Log in</a>
+                <a href="register.html">
+                <button class="btn btn-primary" >Sign Up</button>
+                </a>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="contact-section">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Have questions? We're here to help.</p>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-box">
+                        <h3>Email</h3>
+                        <p>support@educool.com</p>
+                    </div>
+                    <div class="info-box">
+                        <h3>Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-box">
+                        <h3>Address</h3>
+                        <p>123 Education Lane, Learning City</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form id="contactForm">
+                        <input type="text" id="cName" placeholder="Your Name" required>
+                        <input type="email" id="cEmail" placeholder="Your Email" required>
+                        <input type="text" id="cSubject" placeholder="Subject" required>
+                        <textarea id="cMessage" rows="5" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn-submit">Send Message</button>
+                    </form>
+                    <div id="successMsg" style="display:none; color: green; margin-top: 10px;">Message sent successfully!</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="contact.js"></script>
+</body>
+</html>

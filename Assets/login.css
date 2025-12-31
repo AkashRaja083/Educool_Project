@@ -1,0 +1,128 @@
+:root {
+    --primary-purple: #9c27b0;
+    --accent-pink: #e91e63;
+    --text-dark: #333;
+    --bg-light: #f8f9fa;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+
+body {
+    background-color: var(--bg-light);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.logo { 
+    font-size: 24px; 
+    font-weight: bold; 
+    color: var(--primary-purple);
+    margin-bottom: 10px; 
+}
+
+.logo span { 
+    color: var(--text-dark); 
+}
+
+h2 { 
+    margin-bottom: 5px; 
+    color: var(--text-dark); 
+}
+.subtitle { 
+    color: #888; 
+    font-size: 14px; 
+    margin-bottom: 25px; 
+}
+
+.input-group { 
+    text-align: left; 
+    margin-bottom: 15px; 
+}
+
+label { 
+    display: block; 
+    font-size: 13px; 
+    margin-bottom: 5px; 
+    font-weight: 600; 
+}
+
+input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus { 
+    border-color: var(--primary-purple); 
+    box-shadow: 0 0 5px rgba(156, 39, 176, 0.2); 
+}
+
+.password-wrapper { 
+    position: relative; 
+}
+
+.password-wrapper i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #888;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary-purple);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover { 
+    background: var(--accent-pink); 
+}
+
+.error-msg { 
+    color: var(--accent-pink); 
+    font-size: 11px;
+    margin-top: 5px; 
+    display: block; 
+}
+
+.footer-text { 
+    margin-top: 20px; 
+    font-size: 13px; 
+
+}
+
+.footer-text a { 
+    color: var(--primary-purple); 
+    text-decoration: none; 
+    font-weight: 600; 
+}
